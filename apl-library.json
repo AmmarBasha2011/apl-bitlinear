@@ -1,20 +1,20 @@
 {
-  "name": "bitlinear",
-  "package": "bitlinear",
-  "version": "1.0.0",
-  "title": "مكتبة bitlinear للغة APL",
-  "description": "مكتبة bitlinear للغة APL. كلمات عربية للغة APL تلف حزمة bitlinear.",
-  "entry": "bitlinear_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bitlinear"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bitlinear"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bitlinear"
+ "name": "bitlinear",
+ "package": "bitlinear",
+ "version": "1.0.0",
+ "title": "مكتبة bitlinear للغة APL",
+ "description": "تدريب واستدلال بشبكات مُكمّمة إلى 1.58 بت بأسماء عربية: الطبقة الخطية وتحويلها.",
+ "entry": "bitlinear_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bitlinear"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bitlinear"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bitlinear"
 }
